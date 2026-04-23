@@ -1,0 +1,6 @@
+/system/
+/user_guide/
+index.php
+/application/logs/*
+/application/cache/*
+/application/sessions/*
